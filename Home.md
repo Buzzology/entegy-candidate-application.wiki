@@ -1,5 +1,5 @@
 ## How to Use the Service
-The service offers a standard HTTP endpoint that can be accessed locally on port 44393. The amountToWords service is accessible via a GET request sent to the following url:
+The service offers a standard HTTP endpoint that can be accessed locally on port 44393. The amountToWords service is accessible via a GET request at the following url:
 
 [https://localhost:44394/cheques/amountInWords](https://localhost:44394/cheques/amountInWords)
 

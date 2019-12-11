@@ -7,41 +7,40 @@ The following examples show how the service can be used. The sample requests can
 
 The payload below requests that the amountInWords service converts the decimal amount of 49.95 to words
 
-**Valid Request**
+**Valid Request**  
+`GET https://localhost:44394/cheques/amountInWords?amount=49.95 HTTP/1.1`  
+`Host: localhost:44394`  
+`Content-Length: 0`  
+`Content-Type: application/json`  
 
-`GET https://localhost:44394/cheques/amountInWords?amount=49.95 HTTP/1.1`
-`Host: localhost:44394`
-`Content-Length: 0`
-`Content-Type: application/json`
 
-**Expected Response**
-
-`HTTP/1.1 200 OK`
-`Content-Type: application/json; charset=utf-8`
-`Server: Microsoft-IIS/10.0`
-`X-Powered-By: ASP.NET`
-`Date: Wed, 11 Dec 2019 04:17:03 GMT`
-`Content-Length: 123`
-
-`{"success":true,"messages":[],"data":{"amountInWords":"FORTY-NINE DOLLARS AND NINETY-FIVE CENTS"},"page":0,"maxPageSize":0}`
+**Expected Response**  
+`HTTP/1.1 200 OK`  
+`Content-Type: application/json; charset=utf-8`  
+`Server: Microsoft-IIS/10.0`  
+`X-Powered-By: ASP.NET`  
+`Date: Wed, 11 Dec 2019 04:17:03 GMT`  
+`Content-Length: 123`  
+` `  
+`{"success":true,"messages":[],"data":{"amountInWords":"FORTY-NINE DOLLARS AND NINETY-FIVE CENTS"},"page":0,"maxPageSize":0}`  
 
 The next payload provides an example of what to expect when an error occurs. When an invalid amount is passed to the service it will return an error message. The success flag will also be false:
 
 **Invalid Request**
 
-`GET https://localhost:44394/cheques/amountInWords?amount=INVALID_AMOUNT HTTP/1.1`
-`Host: localhost:44394`
-`Content-Length: 0`
-`Content-Type: application/json`
+`GET https://localhost:44394/cheques/amountInWords?amount=INVALID_AMOUNT HTTP/1.1`  
+`Host: localhost:44394`  
+`Content-Length: 0`  
+`Content-Type: application/json`  
 
 **Expected Response**
 
-> `HTTP/1.1 200 OK`
-> `Content-Type: application/json; charset=utf-8`
-> `Server: Microsoft-IIS/10.0`
-> `X-Powered-By: ASP.NET`
-> `Date: Wed, 11 Dec 2019 04:17:59 GMT`
-> `Content-Length: 159`
+`HTTP/1.1 200 OK`  
+`Content-Type: application/json; charset=utf-8`  
+`Server: Microsoft-IIS/10.0`  
+`X-Powered-By: ASP.NET`  
+`Date: Wed, 11 Dec 2019 04:17:59 GMT`  
+`Content-Length: 159`  
 
 `{"success":false,"messages":[{"id":null,"text":"Please ensure that amount is a valid decimal: $INVALID_AMOUNT","type":0}],"data":null,"page":0,"maxPageSize":0}`
 

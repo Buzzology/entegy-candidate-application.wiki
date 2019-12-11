@@ -5,7 +5,7 @@ The service offers a standard HTTP endpoint that can be accessed locally on port
 
 The following examples show how the service can be used. The sample requests can be added to a tool such as Fiddler or Postman.
 
-The payload below requests that the amountInWords services converts the decimal amount of 49.95 to words
+The payload below requests that the amountInWords service converts the decimal amount of 49.95 to words
 
 **Valid Request**
 

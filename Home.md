@@ -49,7 +49,7 @@ The next payload provides an example of what to expect when an error occurs. Whe
 ### Number to Words Logic
 I initially implemented a solution utilising a number of ternary operators based off the following stackoverflow post: https://stackoverflow.com/a/1691675/522859. I found the concise structure of the code made it significantly easier to read compared to most other solutions.
 
-
+![](https://lh6.googleusercontent.com/vZ12GLqrMh-0q5ivZKzwBbIKIVrPRifRSpjR3rqYhkCuWvPikhAX5pIn0vW-LDqFTvDmH2i5bMQ23L9ysxs8jzv8UDUOzOaA39sFLI62UUYlLhGUvcXFseKnlOOJP89hC-NHcFtm)
 
 After a little testing I found that while the ternary operators appeared neater they made debugging tedious. It was difficult to determine which operator was causing an issue without manually stepping through the code. After refactoring I converted the solution into something more similar to the following: https://stackoverflow.com/a/794831/522859
 

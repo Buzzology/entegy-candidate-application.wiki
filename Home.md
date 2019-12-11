@@ -53,7 +53,7 @@ I initially implemented a solution utilising a number of ternary operators based
 
 After a little testing I found that while the ternary operators appeared neater they made debugging tedious. It was difficult to determine which operator was causing an issue without manually stepping through the code. After refactoring I converted the solution into something more similar to the following: https://stackoverflow.com/a/794831/522859
 
-
+![https://stackoverflow.com/a/794831/522859](https://lh4.googleusercontent.com/bkG9LXIo9MaYn57AzhWJEBQi5PdlQon3EJLPkDAcB5jdY5N4ydhzHZ8sUNW_29-2v-QidPjbrOa5_YqYQL6sHtgQCY8yq-ADa2BB5SIZST-eVP9SXeXPFXNvEZRa4ftdSnOAwAtE)
 
 An alternative to rolling my own custom convertor would’ve been to utilise an existing library. This may have been beneficial as it would likely have already edge cases that I only found through testing. A potential candidate may have been  https://humanizr.net/.
 
